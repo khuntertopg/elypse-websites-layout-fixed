@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "html": 134,
+    "local_references": 3819,
+    "images": 435,
+    "jsonld": 121,
+    "css": 24,
+    "js": 24,
+    "assets": 264
+  },
+  "issues": []
+}

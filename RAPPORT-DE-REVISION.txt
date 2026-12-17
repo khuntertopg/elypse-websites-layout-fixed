@@ -1,0 +1,33 @@
+ELYPSE — RAPPORT DE RÉVISION
+
+Périmètre : 11 sites actifs, 102 pages initiales, 121 pages après correction (hors galerie et copie SEO Bidal). Source : archive fournie, briefs, plans et notes internes. Les contacts et affirmations existants n'ont pas été revalidés auprès des entreprises. Les logos, photos et animations d'origine ont été conservés. Les nouvelles pages utilisent des guides de préparation et des schémas de principe, non des références de chantier inventées.
+
+AJOUTS (19)
+Fonteneau (9 → 11) : portails-clotures, escaliers-rampes-garde-corps.
+Karadag (10 → 11) : facades, guide conditionnel (chantiers de façade seuls à confirmer).
+Perrin (10 → 11) : liste-de-debit, avec lignes dynamiques et récapitulatif imprimable.
+Rondins (9 → 10) : calcul-paillage, surface directe ou rectangles, volume et préremplissage de la demande de prix.
+Mickaël (8 → 10) : creation-pelouse, entretien-jardin, avec fiche locale.
+Amossé (10 → 12) : depannage, sanitaire (ancienne adresse rétablie).
+Lor Concept (10 → 11) : zinguerie.
+Bidal (11 → 12) : pose-fenetre-de-toit, ancienne adresse conservée ; copie SEO et sitemap synchronisés.
+Francru (11 → 12) : choisir-emballage, comparaison de trois familles.
+Doubs-Jura (9 → 11) : preparer-location, facade-toiture, fiche locale.
+Éco Littoral (5 → 10) : chauffage, depannage-plomberie, mentions-legales, confidentialite, 404.
+
+CORRECTIONS ET CONDITIONNEMENT
+- Suppression du fragment de code visible sur quatre mentions légales : Karadag, Rondins, Mickaël, Perrin. Le reste de ces textes est inchangé.
+- Liens contextuels et accès depuis les accueils ; galerie de 11 sites avec liste complète des pages et repères Nouveau.
+- Éco Littoral : liens juridiques en pied de page, bouton d'appel sur Contact, documentation mise à jour.
+- Les guides ne transmettent rien ; les outils sont locaux. Le volume de paillage ne prétend pas prédire le conditionnement commercial.
+- Copie SEO Bidal synchronisée (11 URL de sitemap, hors 404). Aucune indexation autorisée.
+- Anciennes archives ZIP, répertoire .fab et ancienne copie imbriquée Éco Littoral exclus ; sources actives, notes, plans et aperçus historiques conservés.
+
+RESTE À ÉTUDIER
+14 propositions du plan initial (8 secondaires, 6 conditionnelles) non transformées en pages : eau chaude Amossé, réalisations Bidal, couverture provisoire Doubs-Jura, salle de bains Éco Littoral, réalisations Fonteneau, petits immeubles Karadag, clôture et livraison Rondins, sarking Lor, haies/massifs Mickaël, dimensions et atelier Francru, sciage à façon et terrasse Perrin. Ces propositions ne sont pas des pages requises par les briefs initiaux ; certaines exigent des données supplémentaires, d'autres peuvent être approfondies lors d'une prochaine révision.
+Les mentions légales et la confidentialité sont des textes de maquette, à faire compléter et valider par les éditeurs. Confirmer coordonnées, qualifications, prestations et droits visuels. Aucun formulaire réel, aucun déploiement.
+
+VÉRIFICATIONS
+Audit automatique des références locales, ancres, titres, descriptions, H1, identifiants, données structurées, assets et syntaxe JavaScript. Les résultats chiffrés figurent dans audit-results.json. Le navigateur Chromium disponible refuse les navigations locales (ERR_BLOCKED_BY_ADMINISTRATOR) : aucun résultat de rendu, de test interactif ou de compatibilité mobile n'est revendiqué. Le BAT/PowerShell est fourni pour Windows mais n'a pas été exécuté ici. Suivre GUIDE-DE-TEST.txt sur le poste cible.
+
+Résultat : 0 erreur détectée ; 134 fichiers HTML, 3819 références locales, 435 occurrences d’images, 121 graphes JSON-LD, 24 feuilles CSS, 24 scripts JS (node --check), 264 fichiers assets.

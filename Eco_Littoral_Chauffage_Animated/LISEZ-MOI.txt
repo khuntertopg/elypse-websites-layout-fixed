@@ -1,0 +1,9 @@
+ÉCO LITTORAL CHAUFFAGE — maquette locale Elypse
+
+Ouvrir index.html. Les dix pages utilisent les fichiers motion.css, motion.js et assets du même dossier. L’ancienne copie imbriquée a été retirée.
+
+Les images d’origine étaient indisponibles. Les deux intérieurs sont des illustrations générées par IA. Le paysage, les équipements et le symbole en forme de goutte sont des dessins de démonstration, sans portrait ni logo officiel. Tous ces fichiers sont locaux. L’affichage et les transitions ne dépendent d’aucun serveur distant.
+
+La rubrique Services change d’illustration au défilement, au survol et au clavier. Les réglages de réduction des animations du navigateur sont pris en compte. Aucun formulaire de transmission. Les liens téléphone et e-mail utilisent des coordonnées réelles.
+
+La maquette reste en noindex, nofollow. Vérifier les coordonnées, les droits, les certifications et les textes, puis faire valider les pages juridiques de démonstration et obtenir l’accord de l’entreprise avant toute mise en ligne.

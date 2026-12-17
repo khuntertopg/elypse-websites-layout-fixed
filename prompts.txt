@@ -1,0 +1,141 @@
+# Prompts des 10 sites
+
+## 1. Fonteneau
+
+```text
+Crée la refonte complète du site de Fonteneau, serrurerie, ferronnerie et métallerie à Montreuil-Bellay (49). Site actuel : https://sarl-fonteneau.fr.gd/ . Lis d'abord toutes ses pages et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : entreprise créée en 2007, fabricant poseur. Garde-corps, grilles, escaliers, rampes, portails, fenêtres, portes, vérandas, marquises, en alu ou acier. Particuliers et industriels.
+Contact : 02 41 53 28 78, 06 76 41 79 87, sarl.fonteneau@orange.fr, La Petite Champagne, route de Loudun, 49260 Montreuil-Bellay.
+Pages : accueil, serrurerie, ferronnerie, métallerie, atelier, contact, mentions légales, confidentialité, 404.
+Design : acier brut et tuffeau du Saumurois. Idée forte : un trait de métal se plie en garde-corps, puis en escalier, puis en portail au défilement.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix ou réalisation. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer, dont les noms des dirigeants.
+```
+
+## 2. Karadag & Fils
+
+```text
+Crée la refonte complète du site de Karadag & Fils, maçonnerie et gros œuvre à Rixheim (68). Site actuel : http://www.karadagetfils.com/ . Lis d'abord toutes ses pages et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : entreprise familiale, en activité depuis 1986, rayon de 60 km autour de Mulhouse. Gros œuvre, béton armé, terrassement, VRD, crépissage, ravalement, coordination de chantier. Maisons individuelles et petits immeubles.
+Contact : 03 89 55 36 94, info@karadagetfils.com, 128 rue de l'Île Napoléon, 68170 Rixheim.
+Pages : accueil, gros œuvre, terrassement et réseaux, construction de maison, réalisations, entreprise, contact, mentions légales, confidentialité, 404.
+Design : rouge du logo et béton clair. Idée forte : une maison en coupe se construit des fondations au toit au défilement, chaque étape menant à un service.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix ou réalisation. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer.
+```
+
+## 3. Scierie Perrin
+
+```text
+Crée la refonte complète du site de la Scierie Perrin, spécialiste de l'épicéa d'altitude à Longchaumois (39). Site actuel : http://www.scierie-perrin-jura.com/ . Lis d'abord toutes ses pages et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : entreprise familiale créée en 1947, située à 950 m. Épicéas du Haut-Jura issus de forêts entre 800 et 1 350 m. Charpente, ossature, bardages, planchers, lames de terrasse, lambris brossés, flachés ou éclatés. Séchage, traitement à la demande, vente directe.
+Contact : 03 84 60 62 25, scierieperrin@orange.fr, route de Repenty, 39400 Longchaumois.
+Pages : accueil, scierie, charpente et ossature, bardages et planchers, lambris, conseils de pose, contact, mentions légales, confidentialité, 404.
+Design : hiver du Haut-Jura et bois blond. Idées fortes : une échelle d'altitude de 800 à 1 350 m guide le défilement, et un nuancier permet de comparer les finitions.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix ou réalisation. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer, dont les horaires.
+```
+
+## 4. Les Rondins de Sologne
+
+```text
+Crée la refonte complète du site des Rondins de Sologne, rondins et copeaux de châtaignier à Jouy-le-Potier (45). Site actuel : http://www.lesrondins.com/ . Lis d'abord toutes ses pages et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : rondins de châtaignier de 6 à 20 cm de diamètre, ronds, fendus, appointis, chanfreinés ou percés, sans traitement chimique. Copeaux pour le paillage et le chauffage.
+Contact : 02 38 45 81 54, 06 21 29 01 31, lesrondinsdesologne@orange.fr, route d'Ardon, 45370 Jouy-le-Potier.
+Pages : accueil, rondins, copeaux, usages, demande de prix, contact, mentions légales, confidentialité, 404.
+Design : sous-bois de Sologne, écorce et bois clair. Idée forte : un sélecteur de 6 à 20 cm compare visuellement les diamètres et les façonnages, puis préremplit la demande de prix.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix ou réalisation. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer, dont l'ancienneté, la durabilité et les normes annoncées.
+```
+
+## 5. Mickaël Paysage
+
+```text
+Crée la refonte complète du site de Mickaël Paysage, paysagiste à Pagny-sur-Moselle (54). Site actuel : http://www.mickael-paysage.fr/ . Lis d'abord toutes ses pages, y compris les textes contenus dans les images, et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : entreprise de paysage annonçant une activité de service à la personne, son appartenance à une coopérative de professionnels à domicile et le règlement par CESU.
+Contact : 06 81 59 66 58, contact@mickael-paysage.fr, 12 rue des Jardins de la Haye, 54530 Pagny-sur-Moselle.
+Pages : accueil, prestations attestées par le site, réalisations, service à la personne, contact, mentions légales, confidentialité, 404.
+Design : un jardin lorrain lumineux, à l'opposé du fond noir actuel. Idée forte : le jardin change avec les quatre saisons, avec un calendrier de conseils généraux clairement distinct des prestations.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix ou réalisation. N'affiche pas la promesse « 50 % » sans confirmation. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer, dont l'agrément et l'avantage fiscal.
+```
+
+## 6. Amossé
+
+```text
+Crée la refonte complète du site d'Amossé, électricité, chauffage et plomberie à Mésanger (44). Site actuel : https://www.sarl-amosse.fr/ . Lis d'abord toutes ses pages, surtout l'historique, et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : entreprise créée en 1945 par Gilbert Amossé, qui se déplaçait à vélo. Magasin ouvert en 1950, plomberie développée à partir de 1957. Aujourd'hui : électricité, chauffage, plomberie, sanitaire, énergies renouvelables. Neuf, rénovation et dépannage.
+Contact : 02 40 96 75 16, sarl-amosse@wanadoo.fr, 313 rue Cornouaille, 44522 Mésanger.
+Pages : accueil, électricité, chauffage, plomberie et salle de bains, énergies renouvelables, histoire, contact, mentions légales, confidentialité, 404.
+Design : bleu et jaune du logo, modernisés. Idée forte : un fil électrique relie le vélo de 1945 aux métiers d'aujourd'hui.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix ou réalisation. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer, dont les labels, la direction et la forme juridique.
+```
+
+## 7. Lor Concept Toiture
+
+```text
+Crée la refonte complète du site de Lor Concept Toiture, charpente et couverture à Tomblaine, près de Nancy (54). Site actuel : http://lorconcept-toiture.com/ . Lis d'abord toutes ses pages et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : intervention dans un rayon de 60 km autour de Nancy. Charpente, couverture en tuile, ardoise ou zinc, zinguerie, gouttières, habillage de cheminée, fenêtres de toit, isolation des combles et sarking.
+Contact : 03 83 27 73 31, contact@lorconcept-toiture.com, 73 bis rue de la Grande Haie, 54510 Tomblaine.
+Pages : accueil, charpente, couverture et zinguerie, fenêtres de toit, isolation, réalisations, contact, mentions légales, confidentialité, 404.
+Design : toits de Nancy, gris ardoise, zinc et rouge du logo. Idée forte : une toiture interactive s'ouvre couche par couche, chacune menant au service concerné.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix ou réalisation. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer, dont Qualibat RGE et le statut Velux.
+```
+
+## 8. Bidal Toiture
+
+```text
+Crée la refonte complète du site de Bidal Toiture, couverture et charpente à Charnay (25). Site actuel : https://www.bidal-toiture.com/ . Lis d'abord toutes ses pages et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : en activité depuis 1996 dans le Doubs, le Jura et la Haute-Saône. Ardoise, zinc, cuivre, tuile, isolation, fenêtres de toit, charpente et ossature bois. Construction et rénovation.
+Contact : 03 81 63 74 75, 06 77 03 78 56, contact@bidal-toiture.com, 53 route de Cessey, 25440 Charnay.
+Pages : accueil, couverture et zinguerie, charpente, isolation et fenêtres de toit, ossature bois, entreprise et moyens techniques, recrutement, contact, mentions légales, confidentialité, 404.
+Design : matières en très gros plan. Idée forte : un comparateur tuile, ardoise, zinc et cuivre, où l'on voit le cuivre se patiner. La page recrutement doit donner envie de rejoindre l'équipe.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix, réalisation ou offre d'emploi. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer, dont les certificats et l'offre d'apprentissage datée de juin 2024.
+```
+
+## 9. Scierie Francru
+
+```text
+Crée la refonte complète du site de la Scierie Francru, fabricant de caisses et palettes en bois aux Ageux (60). Site actuel : http://www.scierie-francru.fr/ . Lis d'abord toutes ses pages et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : caisses à claire-voie, caisses maritimes, palettes standard ou sur mesure, petites et grandes séries, traitement NIMP 15. Négoce de bois de charpente et de bardage pour professionnels et particuliers. Sud de l'Oise.
+Contact : 03 44 26 64 10, 06 84 67 02 06, scierie.francru@orange.fr, 180 rue Patrick Simiand, 60700 Les Ageux.
+Pages : accueil, caisses, caisses maritimes, palettes, NIMP 15, bois de charpente et bardage, demande de devis, contact, mentions légales, confidentialité, 404.
+Design : industriel et net, jaune du logo, marquages au pochoir. Idée forte : un configurateur longueur × largeur × hauteur dessine la caisse et préremplit le devis, sans afficher de prix.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix ou réalisation. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer, dont l'agrément NIMP 15 FR PI 12248.
+```
+
+## 10. Doubs-Jura Échafaudages
+
+```text
+Crée la refonte complète du site de Doubs-Jura Échafaudages, location et montage à Granges-Narboz (25). Site actuel : http://www.doubs-jura-echafaudage.com/ . Lis d'abord toutes ses pages et reprends-en les faits, le logo et les photos exploitables.
+
+Faits : intervention dans le Doubs, le Jura et la Haute-Saône, pour particuliers et professionnels. Échafaudages de façade et de couvreur, filets de protection, plateformes, sapines et escaliers d'accès, parapluies, scènes de concert et de spectacle.
+Contact : 03 81 38 26 70, 06 07 67 14 56, piralla-sebastien@orange.fr, 1 rue Thomas Edison, 25300 Granges-Narboz.
+Pages : accueil, particuliers, professionnels, accès et sécurité, scènes et événements, contact, mentions légales, confidentialité, 404.
+Design : jaune et noir du logo, structure tubulaire. Idée forte : l'échafaudage monte étage par étage au défilement, chaque niveau présentant un service.
+
+Technique : HTML/CSS/JS statique, liens relatifs, compatible GitHub Pages, responsive dès 360 px, téléphone cliquable visible d'emblée sur mobile, navigation au clavier, animations coupées si prefers-reduced-motion. Formulaire de démonstration avec validation, indiquant qu'aucune demande n'est envoyée.
+Règles : n'invente ni avis, chiffre, label, prix ou réalisation. Signale les photos d'illustration. Mets noindex, nofollow partout et, en pied de page, « Maquette de démonstration proposée par Elypse, site non officiel ». Évite le style de modèle générique. Teste liens, images, mobile et console, puis liste les points à confirmer, dont la date de création et les normes annoncées.
+```

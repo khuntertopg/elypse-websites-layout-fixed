@@ -1,0 +1,20 @@
+ELYPSE — TEST LOCAL / LOCAL REVIEW
+
+1. Extraire intégralement le ZIP dans un dossier Windows (ne pas ouvrir le BAT depuis le ZIP).
+2. Double-cliquer sur CHECK-WEBSITES.bat. Le serveur PowerShell écoute uniquement sur 127.0.0.1, sur un port libre entre 8787 et 8797, et ouvre la galerie dans le navigateur par défaut.
+3. Garder la fenêtre noire ouverte pendant la visite. Ctrl+C arrête le serveur.
+4. Si le serveur est bloqué, double-cliquer sur OPEN-OFFLINE.bat ou index.html. Aucun logiciel à installer. Les aperçus en iframe peuvent être limités par certains navigateurs en mode fichier.
+5. Dans la galerie : Ouvrir le site = onglet indépendant ; Aperçu = adaptatif, 360 px ou 1440 px ; la liste dépliable donne accès à toutes les pages, avec les ajouts marqués Nouveau.
+
+À TESTER DANS LE NAVIGATEUR
+- Accueil, menus, liens internes et retour, sur ordinateur et mobile (360 px minimum).
+- Défilement, animations, touches Tab et Échap, dialogues, réduction des animations dans les réglages du système.
+- Formulaires : données fictives uniquement. Aucun envoi n'est prévu. Ne pas utiliser les liens téléphoniques ou mail pour un test qui déclencherait une vraie communication.
+- Rondins : surface 20 m², épaisseur 5 cm = 1 m³. Tester aussi deux rectangles 2 × 3 et 4 × 2 = 14 m², puis 10 cm = 1,4 m³. Vérifier le préremplissage de Demande de prix et le sélecteur historique.
+- Perrin : ajouter deux lignes de débit, créer le récapitulatif, retirer une ligne, copier ou imprimer.
+- Mickaël et Doubs-Jura : sélectionner des besoins et compléter une fiche, créer le récapitulatif, copier.
+- Éco Littoral : nouvelles pages, liens juridiques et page 404. Avec le serveur, ajouter /absente/test.html après le nom d'un site pour tester une réponse 404.
+- Ouvrir les outils de développement (F12) pour consulter Console et Réseau.
+
+Bidal-SEO/revision est une copie SEO séparée, hors galerie, à examiner via son index.html. Elle n'est pas une douzième entreprise.
+Toutes les maquettes restent non officielles et noindex, nofollow. Rien n'a été publié.

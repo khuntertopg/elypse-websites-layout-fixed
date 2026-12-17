@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Maquette : noindex dans les pages HTML.

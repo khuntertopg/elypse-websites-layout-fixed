@@ -1,0 +1,64 @@
+ELYPSE — CORRECTION DES ESPACES VIDES
+
+33 sections de 9 sites corrigées : titre sur une ligne pleine largeur, articles répartis en grille responsive, espacements réduits.
+Aucun texte HTML, image, formulaire, script, lien ou métadonnée modifié. Les 11 sites de la galerie et la copie SEO sont conservés.
+Les aperçus historiques fournis dans le ZIP restent inchangés.
+
+PAGES CONCERNÉES
+
+Amosse (4)
+- chauffage.html : Chauffer le logement
+- electricite.html : Votre installation
+- energies.html : Chaleur ou électricité ?
+- plomberie.html : Les travaux de plomberie
+
+Doubs-Jura-Echafaudages (4)
+- acces.html : Choisir les équipements
+- evenements.html : Votre manifestation
+- particuliers.html : Vos travaux
+- professionnels.html : Du devis au démontage
+
+Fonteneau (4)
+- atelier.html : De l’idée à la pose .
+- ferronnerie.html : Lignes et courbes .
+- metallerie.html : Structures et passages .
+- serrurerie.html : Accès et protection .
+
+Karadag-et-Fils (4)
+- entreprise.html : Autour de Mulhouse
+- gros-oeuvre.html : Les ouvrages
+- maison.html : Votre chantier
+- terrassement.html : Sur le terrain
+
+Les-Rondins-de-Sologne (1)
+- copeaux.html : Deux usages
+
+Lor-Concept-Toiture (4)
+- charpente.html : L’ossature du toit
+- couverture.html : Matériaux et détails
+- fenetres.html : Ouvertures et accessoires
+- isolation.html : Sous le toit ou par-dessus
+
+Mickael-Paysage (2)
+- prestations.html : Au jardin
+- service.html : Avant de réserver
+
+Scierie-Francru (6)
+- bois.html : Préparer sa liste de bois
+- caisses.html : Définir votre emballage
+- index.html : La scierie des Ageux
+- maritimes.html : Préparer une expédition
+- nimp-15.html : Pour votre demande
+- palettes.html : Choisir une palette
+
+Scierie-Perrin (4)
+- bardages.html : Du sol à la façade
+- charpente.html : Préparer un débit
+- conseils.html : Choisir un assemblage
+- scierie.html : Le travail du bois
+
+TESTS
+165 vérifications de sections isolées dans Chromium aux largeurs 360, 768, 1024, 1440 et 1836 px. Aucun débordement ou chevauchement du titre détecté.
+Les sections HTML et leurs CSS d’origine ont été chargées dans une page de test en mémoire, avec les polices locales intégrées si présentes. Les navigations locales complètes restent bloquées par le navigateur de cet environnement ; les scripts et les interactions des pages complètes ne sont donc pas retestés.
+Perrin / charpente : hauteur de section 803 px avant, 499 px après à 1836 px (environ -38 %).
+Aucun déploiement. Pour tester les sites complets, extraire le ZIP et lancer CHECK-WEBSITES.bat.

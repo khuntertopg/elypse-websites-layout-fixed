@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+<defs>
+<linearGradient id="ceramic" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce3df"/></linearGradient>
+<linearGradient id="metal"><stop stop-color="#849593"/><stop offset=".45" stop-color="#eef7f4"/><stop offset="1" stop-color="#66827c"/></linearGradient>
+</defs>
+<ellipse cx="300" cy="381" rx="214" ry="16" fill="#244f4824"/>
+<g fill="none" stroke="#1d4443" stroke-width="4" stroke-linejoin="round">
+<path d="M290 117V19" stroke="url(#metal)" stroke-width="50"/>
+<path d="M210 302V399" stroke="#bb784a" stroke-width="15"/><rect x="199" y="347" width="22" height="16" rx="1" fill="url(#metal)"/><path d="M258 302V399" stroke="#bb784a" stroke-width="15"/><rect x="247" y="347" width="22" height="16" rx="1" fill="url(#metal)"/><path d="M337 302V399" stroke="#bb784a" stroke-width="15"/><rect x="326" y="347" width="22" height="16" rx="1" fill="url(#metal)"/><path d="M390 302V399" stroke="#bb784a" stroke-width="15"/><rect x="379" y="347" width="22" height="16" rx="1" fill="url(#metal)"/>
+<rect x="177" y="57" width="246" height="264" rx="18" fill="url(#ceramic)"/>
+<path d="M177 235h246"/><rect x="242" y="250" width="116" height="52" rx="7" fill="#102b30"/>
+<circle cx="261" cy="276" r="9" fill="#d5eaac"/><circle cx="339" cy="276" r="9" fill="white"/>
+<path d="M285 276h30" stroke="#a9d5e5" stroke-width="9"/><path fill="#e68a55" d="M300 119q-43 52 0 60 43-8 0-60"/>
+</g></svg>

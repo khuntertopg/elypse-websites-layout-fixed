@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+<defs>
+<linearGradient id="ceramic" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dce3df"/></linearGradient>
+<linearGradient id="metal"><stop stop-color="#849593"/><stop offset=".45" stop-color="#eef7f4"/><stop offset="1" stop-color="#66827c"/></linearGradient>
+</defs>
+<ellipse cx="300" cy="381" rx="214" ry="16" fill="#244f4824"/>
+<g fill="none" stroke="#1d4443" stroke-width="4" stroke-linejoin="round">
+<path d="M139 66v148q0 42 42 42h227q44 0 44 44v66" stroke="#834a2c" stroke-width="50"/>
+<path d="M139 66v148q0 42 42 42h227q44 0 44 44v66" stroke="#d89359" stroke-width="44"/>
+<path d="M130 66v148q0 34 51 34h227q34 0 34 52v66" stroke="#ffc890" stroke-width="6"/>
+<path d="M295 266V144" stroke="url(#metal)" stroke-width="30"/><circle cx="295" cy="256" r="47" fill="url(#metal)"/><rect x="217" y="124" width="156" height="30" rx="14" fill="#c85735"/>
+<path d="M209 223v66m172-66v66" stroke="url(#metal)" stroke-width="20"/>
+</g></svg>
